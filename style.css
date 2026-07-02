@@ -1,0 +1,112 @@
+/* Reset basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Using a friendly, rounded font fallback */
+    font-family: 'Nunito', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* A bright, sky-blue gradient background */
+    background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.weather-card {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px 30px;
+    border-radius: 24px; /* Softer, larger rounded corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.search-box {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px 20px;
+    border: 2px solid #e1e8ef;
+    border-radius: 30px; /* Pill-shaped input */
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input:focus {
+    border-color: #66a6ff; /* Highlights blue when typing */
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #ffb142; /* Sunny orange/yellow */
+    color: white;
+    border: none;
+    border-radius: 30px; /* Pill-shaped button */
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(255, 177, 66, 0.3);
+}
+
+button:hover {
+    background-color: #ff9f1a;
+    transform: translateY(-2px); /* Slight jump effect on hover */
+    box-shadow: 0 6px 15px rgba(255, 159, 26, 0.4);
+}
+
+button:active {
+    transform: translateY(1px); /* Press-down effect */
+}
+
+.weather-display {
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 3px dashed #e1e8ef; /* Playful dashed divider */
+}
+
+.weather-display h3 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+    font-size: 24px;
+}
+
+.weather-display p {
+    margin: 10px 0;
+    color: #576574;
+    font-size: 16px;
+}
+
+.weather-display p strong {
+    color: #66a6ff; /* Make the labels pop with color */
+}
+
+.error-text {
+    color: #ff5252 !important;
+    font-weight: bold;
+    background-color: #ffefef;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.placeholder-text {
+    color: #a4b0be;
+    font-style: italic;
+}
